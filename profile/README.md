@@ -1,5 +1,7 @@
 ## Data Dynamics 오픈소스
 
+**한국어** | [English](https://github.com/DataDynamics-OSS/.github/blob/main/profile/README.en.md)
+
 [Data Dynamics](https://www.data-dynamics.io)가 데이터 플랫폼을 구축·운영하면서 만든 도구를 공개하는 곳입니다. AI Agent 개발 Framework, 메타데이터 카탈로그, 플랫폼 Client, Apache NiFi 확장과 모니터링, 데이터베이스 빌드·이중화 도구, UI 컴포넌트를 제공합니다.
 
 ### AI Agent · 카탈로그
